@@ -9,9 +9,10 @@ I'm a passionate **student** who loves exploring new horizons in tech. Whether i
 - 🔥 Interested in innovative projects and problem-solving
 
 ## 🏆 Featured Project
-[![Portfolio](https://img.shields.io/badge/My%20Favorite%20Repo-DinuSreekumar-blue)](https://github.com/Dinu-Sreekumar/DinuSreekumar)
+[![Portfolio](https://img.shields.io/badge/My%20Favorite%20Repo-Virtual%20Piano-blue)](https://github.com/Dinu-Sreekumar/Virtual-Piano)
 
 ## 📂 Top Repositories
+- [Virtual-Piano](https://github.com/Dinu-Sreekumar/Virtual-Piano)  
 - [Zephyrus7.0-Coding](https://github.com/Dinu-Sreekumar/Zephyrus7.0-Coding)  
 - [Customer-Churn-Prediction](https://github.com/Dinu-Sreekumar/Customer-Churn-Prediction)  
 - [Python-Finance-Tracker](https://github.com/Dinu-Sreekumar/Python-Finance-Tracker)  
