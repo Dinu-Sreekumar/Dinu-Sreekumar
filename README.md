@@ -27,7 +27,16 @@ I'm a passionate **student** who loves exploring new horizons in tech. Whether i
 
 ![Dinu Sreekumar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dinu-Sreekumar&show_icons=true&hide_title=true)
 
-sudo mkdir -p /media/mint/9359581d-3c69-48cf-a4b7-5039d8/boot/efi && sudo mount /dev/sda1 /media/mint/9359581d-3c69-48cf-a4b7-5039d8/boot/efi
+# 1. Bind the live system's hardware detection to your hard drive
+sudo mount --bind /dev /media/mint/9359581d-3c69-48cf-a4b7-5039d8/dev
+sudo mount --bind /proc /media/mint/9359581d-3c69-48cf-a4b7-5039d8/proc
+sudo mount --bind /sys /media/mint/9359581d-3c69-48cf-a4b7-5039d8/sys
 
+# 2. Step inside your actual 1TB HDD environment
+sudo chroot /media/mint/9359581d-3c69-48cf-a4b7-5039d8
 
-sudo grub-install --boot-directory=/media/mint/9359581d-3c69-48cf-a4b7-5039d8/boot --bootloader-id=ubuntu --target=x86_64-efi --efi-directory=/media/mint/9359581d-3c69-48cf-a4b7-5039d8/boot/efi --removable /dev/sda
+# 3. Force-install the bootloader locally onto the drive (Notice the paths are simple now!)
+grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=ubuntu --removable /dev/sda
+
+# 4. Exit the hard drive environment safely when finished
+exit
