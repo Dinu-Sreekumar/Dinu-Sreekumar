@@ -26,3 +26,8 @@ I'm a passionate **student** who loves exploring new horizons in tech. Whether i
 > “Always learning, always growing.”
 
 ![Dinu Sreekumar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dinu-Sreekumar&show_icons=true&hide_title=true)
+
+sudo mkdir -p /media/mint/9359581d-3c69-48cf-a4b7-5039d8/boot/efi && sudo mount /dev/sda1 /media/mint/9359581d-3c69-48cf-a4b7-5039d8/boot/efi
+
+
+sudo grub-install --boot-directory=/media/mint/9359581d-3c69-48cf-a4b7-5039d8/boot --bootloader-id=ubuntu --target=x86_64-efi --efi-directory=/media/mint/9359581d-3c69-48cf-a4b7-5039d8/boot/efi --removable /dev/sda
