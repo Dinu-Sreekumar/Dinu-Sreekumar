@@ -27,4 +27,16 @@ I'm a passionate **student** who loves exploring new horizons in tech. Whether i
 
 ![Dinu Sreekumar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dinu-Sreekumar&show_icons=true&hide_title=true)
 
-sudo grub-install --boot-directory=/media/mint/9359581d-3c69-48cf-a4b7-5039d8/boot --efi-directory=/media/mint/9359581d-3c69-48cf-a4b7-5039d8/boot/efi --target=x86_64-efi --bootloader-id=ubuntu --removable --root-directory=/media/mint/9359581d-3c69-48cf-a4b7-5039d8 /dev/sda
+sudo chroot "/media/mint/9359581d-3c69-48cf-a4b7-b22cd05039d8" dpkg --configure -a
+
+sudo chroot "/media/mint/9359581d-3c69-48cf-a4b7-b22cd05039d8" apt-get install -y
+
+sudo chroot "/media/mint/9359581d-3c69-48cf-a4b7-b22cd05039d8" apt-get purge --allow-remove-essential -y grub-common
+
+sudo chroot "/media/mint/9359581d-3c69-48cf-a4b7-b22cd05039d8" apt-get purge --allow-remove-essential -y grub2-common
+
+sudo chroot "/media/mint/9359581d-3c69-48cf-a4b7-b22cd05039d8" apt-get purge --allow-remove-essential -y shim-signed
+
+sudo chroot "/media/mint/9359581d-3c69-48cf-a4b7-b22cd05039d8" apt-get purge --allow-remove-essential -y grub-common:amd64
+
+sudo chroot "/media/mint/9359581d-3c69-48cf-a4b7-b22cd05039d8" apt-get purge --allow-remove-essential -y grub2-common:amd64
